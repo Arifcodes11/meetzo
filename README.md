@@ -32,7 +32,7 @@ Create agent → start call → live captions + recording
 - **Honest AI tiers** — a free Gemini key powers summaries/Q&A (OpenAI is
   an optional fallback; the live voice agent needs paid OpenAI Realtime).
   With no AI key, calls, recordings and transcripts still work and the AI
-  panels say so instead of crashing. See [GEMINI_INTEGRATION.md](./GEMINI_INTEGRATION.md).
+  panels say so instead of crashing. See [docs/GEMINI_INTEGRATION.md](./docs/GEMINI_INTEGRATION.md).
 
 ## Stack
 

@@ -84,7 +84,7 @@ Stream webhooks → /api/webhook → Inngest events
   processing through Inngest rather than blocking requests.
 - **AI:** Gemini for summaries/Q&A/insights with graceful fallback;
   OpenAI is optional (fallback text and the paid live voice agent).
-  See `GEMINI_INTEGRATION.md` in the repo root.
+  See `docs/GEMINI_INTEGRATION.md`.
 - **Billing:** Polar is optional/sandbox; the app works without it.
 - **Graceful degradation:** the build and app succeed before optional
   services are configured; missing keys produce clear in-app messages.
